@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(to right, #fce4ec, #e3f2fd);
+}
+
+h1, h2 {
+  font-weight: 600;
+}
+
+.booking-section {
+  max-width: 1000px;
+}
+.form-label {
+  font-weight: 600;
+  color: #555;
+}
+.btn-outline-secondary img {
+  filter: grayscale(1);
+}
+.dropdown-menu a {
+      cursor: pointer;
+    }

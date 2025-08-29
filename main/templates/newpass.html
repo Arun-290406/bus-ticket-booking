@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {% load static %}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Password Reset</title>
+  <link rel="stylesheet" href="{% static 'css/newpass.css' %}">
+</head>
+<body>
+  <div class="card">
+    <h2>Password</h2>
+    <p>Reset your password to continue using your account.</p>
+
+    {% if messages %}
+      {% for message in messages %}
+        <p style="color: green;">{{ message }}</p>
+      {% endfor %}
+    {% endif %}
+
+    <form method="POST">
+      {% csrf_token %}
+      <div class="input-group">
+        <input type="text" name="username" placeholder="Username" required>
+      </div>
+      <div class="input-group">
+        <input type="password" name="old_password" placeholder="Old Password" required>
+      </div>
+      <div class="input-group">
+        <input type="password" name="new_password" placeholder="New Password" required>
+      </div>
+      <div class="input-group">
+        <input type="password" name="confirm_password" placeholder="Confirm New Password" required>
+      </div>
+      <button type="submit" class="reset-btn">Reset Password</button>
+    </form>
+  </div>
+</body>
+</html>

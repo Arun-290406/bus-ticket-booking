@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TNSTC Women Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+ 
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm px-4 py-3">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold text-danger" href="#">TNSTC Women</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-between" id="mainNavbar">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-3">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Book Ticket</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Track Bus</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Help Desk</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Offers</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3">
+          <a href="#" class="text-dark text-decoration-none d-flex align-items-center">
+            <img src="https://img.icons8.com/ios/24/000000/headset.png" class="me-1" /> Help
+          </a>
+       
+          <div class="dropdown">
+            <a class="dropdown-toggle text-dark text-decoration-none d-flex align-items-center" href="#" data-bs-toggle="dropdown">
+              <img src="https://img.icons8.com/ios/24/000000/language.png" class="me-1" />
+              <span id="currentLang">English</span>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" onclick="setLanguage('en')">English</a></li>
+              <li><a class="dropdown-item" onclick="setLanguage('ta')">தமிழ்</a></li>
+              <li><a class="dropdown-item" onclick="setLanguage('hi')">हिंदी</a></li>
+              <li><a class="dropdown-item" onclick="setLanguage('ml')">മലയാളം</a></li>
+            </ul>
+          </div>
+          <div class="dropdown">
+            <a class="dropdown-toggle text-dark text-decoration-none d-flex align-items-center" href="#" data-bs-toggle="dropdown">
+              <img src="https://img.icons8.com/ios-filled/24/user.png" class="me-1" />
+              Account
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end shadow-sm">
+              <li><a class="dropdown-item" href="#">Cancel Ticket</a></li>
+              <li><a class="dropdown-item" href="#">Change Travel Date</a></li>
+              <li><a class="dropdown-item" href="#">Show My Ticket</a></li>
+              <li><a class="dropdown-item" href="#">Email/SMS</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Login</a></li>
+              <li><a class="dropdown-item" href="#">Logout</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="booking-section text-center my-5 container bg-white p-4 rounded shadow">
+    <h1 id="heading" class="text-danger mb-4">Book Your Festival Journey</h1>
+    <form class="row g-3 justify-content-center">
+      <div class="col-md-3">
+        <select class="form-select" required>
+          <option selected disabled>From</option>
+          <option>Ariyalur</option><option>Chengalpattu</option><option>Chennai</option>
+          <option>Coimbatore</option><option>Cuddalore</option><option>Dharmapuri</option>
+          <option>Dindigul</option><option>Erode</option><option>Kallakurichi</option>
+          <option>Kanchipuram</option><option>Kanniyakumari</option><option>Karur</option>
+          <option>Krishnagiri</option><option>Madurai</option><option>Mayiladuthurai</option>
+          <option>Nagapattinam</option><option>Namakkal</option><option>Nilgiris</option>
+          <option>Perambalur</option><option>Pudukkottai</option><option>Ramanathapuram</option>
+          <option>Ranipet</option><option>Salem</option><option>Sivaganga</option>
+          <option>Tenkasi</option><option>Thanjavur</option><option>Theni</option>
+          <option>Thoothukudi</option><option>Tiruchirappalli</option><option>Tirunelveli</option>
+          <option>Tirupathur</option><option>Tiruppur</option><option>Tiruvallur</option>
+          <option>Tiruvannamalai</option><option>Tiruvarur</option><option>Vellore</option>
+          <option>Viluppuram</option><option>Virudhunagar</option>
+        </select>
+      </div>
+      <div class="col-md-3">
+        <select class="form-select" required>
+          <option selected disabled>To</option>
+          <option>Ariyalur</option><option>Chengalpattu</option><option>Chennai</option>
+          <option>Coimbatore</option><option>Cuddalore</option><option>Dharmapuri</option>
+          <option>Dindigul</option><option>Erode</option><option>Kallakurichi</option>
+          <option>Kanchipuram</option><option>Kanniyakumari</option><option>Karur</option>
+          <option>Krishnagiri</option><option>Madurai</option><option>Mayiladuthurai</option>
+          <option>Nagapattinam</option><option>Namakkal</option><option>Nilgiris</option>
+          <option>Perambalur</option><option>Pudukkottai</option><option>Ramanathapuram</option>
+          <option>Ranipet</option><option>Salem</option><option>Sivaganga</option>
+          <option>Tenkasi</option><option>Thanjavur</option><option>Theni</option>
+          <option>Thoothukudi</option><option>Tiruchirappalli</option><option>Tirunelveli</option>
+          <option>Tirupathur</option><option>Tiruppur</option><option>Tiruvallur</option>
+          <option>Tiruvannamalai</option><option>Tiruvarur</option><option>Vellore</option>
+          <option>Viluppuram</option><option>Virudhunagar</option>
+        </select>
+      </div>
+      <div class="col-md-3">
+        <input type="date" class="form-control" required />
+      </div>
+      <div class="col-md-2">
+        <button type="submit" id="searchBtn" class="btn btn-danger w-100">Search Buses</button>
+      </div>
+    </form>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+  <section class="container text-center my-5">
+    <h2 id="offersTitle">🎉 Festival Offers</h2>
+    <div class="row justify-content-center g-3 mt-3">
+      <div class="col-md-3"><div class="p-3 bg-warning-subtle rounded" id="offer1">💸 Save ₹250 – DIWALI250</div></div>
+      <div class="col-md-3"><div class="p-3 bg-success-subtle rounded" id="offer2">🎓 College Girls – CAMPUS10</div></div>
+      <div class="col-md-3"><div class="p-3 bg-info-subtle rounded" id="offer3">👵 Senior Citizens Travel Discounts</div></div>
+      <div class="col-md-3"><div class="p-3 bg-danger-subtle rounded" id="offer4">👩‍👧‍👧 Group Booking Discounts</div></div>
+    </div>
+  </section>
+
+  <section class="container bg-white p-5 rounded shadow my-5">
+    <h2 id="safetyTitle" class="text-center text-danger mb-4">Your Safety First</h2>
+    <div class="row text-center">
+      <div class="col-md-3" id="safety1">🆘 SOS Emergency Button</div>
+      <div class="col-md-3" id="safety2">📍 Live Bus Tracking</div>
+      <div class="col-md-3" id="safety3">🧑‍✈️ Verified Staff Info</div>
+      <div class="col-md-3" id="safety4">🎧 Tamil / English Instructions</div>
+    </div>
+  </section>
+
+  <section class="container text-center my-5">
+    <h2 id="feedbackTitle">💬 User Feedback</h2>
+    <div id="feedbackText" class="bg-light p-4 rounded shadow mt-3">
+      "Safe and comfy trip during Diwali!" – <em>Anita, Coimbatore</em>
+    </div>
+  </section>
+
+  <footer class="text-center text-muted py-4 bg-white border-top">
+    <p id="footerText">&copy; 2025 TNSTC Women’s Bus Booking. All Rights Reserved.</p>
+  </footer>
+  <script>
+    const content = {
+      en: { heading: "Book Your Festival Journey", search: "Search Buses", offers: "🎉 Festival Offers",
+            offer1: "💸 Save ₹250 – DIWALI250", offer2: "🎓 College Girls – CAMPUS10",
+            offer3: "👵 Senior Citizens Travel Discounts", offer4: "👩‍👧‍👧 Group Booking Discounts",
+            safetyTitle: "Your Safety First", safety: ["🆘 SOS Emergency Button", "📍 Live Bus Tracking", "🧑‍✈️ Verified Staff Info", "🎧 Tamil / English Instructions"],
+            feedbackTitle: "💬 User Feedback", feedbackText: "\"Safe and comfy trip during Diwali!\" – Anita, Coimbatore",
+            footer: "© 2025 TNSTC Women’s Bus Booking. All Rights Reserved." },
+      ta: { heading: "உங்கள் திருநாள் பயணத்தை முன்பதிவு செய்யுங்கள்", search: "பஸ்கள் தேடு", offers: "🎉 பண்டிகை சலுகைகள்",
+            offer1: "💸 ₹250 வரை சலுகை – DIWALI250", offer2: "🎓 மாணவியருக்கான சலுகை – CAMPUS10",
+            offer3: "👵 மூத்த பெண்களுக்கு பயண சலுகை", offer4: "👩‍👧‍👧 குழு முன்பதிவுக்கு சலுகை",
+            safetyTitle: "உங்கள் பாதுகாப்பே முதன்மை", safety: ["🆘 அவசர உதவி பொத்தான்", "📍 நேரடி பஸ் கண்காணிப்பு", "🧑‍✈️ உறுதிப்படுத்தப்பட்ட ஊழியர்கள்", "🎧 தமிழிலும் ஆங்கிலமும் அறிவிப்பு"],
+            feedbackTitle: "💬 பயணிகள் கருத்து", feedbackText: "\"தீபாவளி பயணம் மிகவும் பாதுகாப்பாக இருந்தது!\" – அனிதா, கோயம்புத்தூர்",
+            footer: "© 2025 டிஎன்எஸ்டிசி பெண்கள் பஸ் முன்பதிவு. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை." },
+      hi: { heading: "अपनी त्योहारी यात्रा बुक करें", search: "बस खोजें", offers: "🎉 त्योहारी ऑफ़र",
+            offer1: "💸 ₹250 तक छूट – DIWALI250", offer2: "🎓 कॉलेज छात्राओं के लिए – CAMPUS10",
+            offer3: "👵 वरिष्ठ नागरिकों को छूट", offer4: "👩‍👧‍👧 समूह बुकिंग छूट",
+            safetyTitle: "आपकी सुरक्षा पहले", safety: ["🆘 आपातकालीन बटन", "📍 लाइव बस ट्रैकिंग", "🧑‍✈️ सत्यापित स्टाफ", "🎧 तमिल / अंग्रेज़ी निर्देश"],
+            feedbackTitle: "💬 उपयोगकर्ता प्रतिक्रिया", feedbackText: "\"दीवाली यात्रा आरामदायक और सुरक्षित थी!\" – अनीता, कोयंबटूर",
+            footer: "© 2025 टीएनएसटीसी महिला बस बुकिंग. सभी अधिकार सुरक्षित।" },
+      ml: { heading: "നിങ്ങളുടെ ആഘോഷയാത്ര ബുക്ക് ചെയ്യുക", search: "ബസുകൾ കണ്ടെത്തുക", offers: "🎉 ഉത്സവ ഓഫറുകൾ",
+            offer1: "💸 ₹250 വരെ ഓഫർ – DIWALI250", offer2: "🎓 കോളേജ് പെൺകുട്ടികൾക്ക് – CAMPUS10",
+            offer3: "👵 മുതിർന്ന സ്ത്രീകൾക്കായി യാത്രാ ഇളവ്", offer4: "👩‍👧‍👧 ഗ്രൂപ്പ് ബുക്കിംഗ് ഇളവുകൾ",
+            safetyTitle: "നിങ്ങളുടെ സുരക്ഷ ആദ്യം", safety: ["🆘 അടിയന്തിര ബട്ടൺ", "📍 തത്സമയ ബസ് ട്രാക്കിംഗ്", "🧑‍✈️ സ്ഥിരീകരിച്ച സ്റ്റാഫ്", "🎧 തമിഴ് / ഇംഗ്ലീഷ് നിർദ്ദേശങ്ങൾ"],
+            feedbackTitle: "💬 ഉപയോക്തൃ പ്രതികരണം", feedbackText: "\"ദീപാവലി യാത്ര സുരക്ഷിതവും സൗകര്യപ്രദവുമായിരുന്നു!\" – അനിത, കോയമ്പത്തൂർ",
+            footer: "© 2025 ടി.എൻ.എസ്.ടി.സി വനിത ബസ് ബുക്കിംഗ്. എല്ലാ അവകാശങ്ങളും സംരക്ഷിച്ചിരിക്കുന്നു." }
+    };
+
+    function setLanguage(lang) {
+      localStorage.setItem("lang", lang);
+      document.getElementById("currentLang").textContent =
+        lang === "ta" ? "தமிழ்" : lang === "hi" ? "हिंदी" : lang === "ml" ? "മലയാളം" : "English";
+      applyLanguage(lang);
+    }
+
+    function applyLanguage(lang) {
+      const t = content[lang];
+      document.getElementById("heading").textContent = t.heading;
+      document.getElementById("searchBtn").textContent = t.search;
+      document.getElementById("offersTitle").textContent = t.offers;
+      document.getElementById("offer1").textContent = t.offer1;
+      document.getElementById("offer2").textContent = t.offer2;
+      document.getElementById("offer3").textContent = t.offer3;
+      document.getElementById("offer4").textContent = t.offer4;
+      document.getElementById("safetyTitle").textContent = t.safetyTitle;
+      document.getElementById("safety1").textContent = t.safety[0];
+      document.getElementById("safety2").textContent = t.safety[1];
+      document.getElementById("safety3").textContent = t.safety[2];
+      document.getElementById("safety4").textContent = t.safety[3];
+      document.getElementById("feedbackTitle").textContent = t.feedbackTitle;
+      document.getElementById("feedbackText").textContent = t.feedbackText;
+      document.getElementById("footerText").textContent = t.footer;
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const lang = localStorage.getItem("lang") || "en";
+      setLanguage(lang);
+    });
+  </script>
+</body>
+</html>

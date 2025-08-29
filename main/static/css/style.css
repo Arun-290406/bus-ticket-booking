@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@200;300;400;500;600;700&display=swap');
+@import url('https://fonts.gstatic.com/s/opensans/v40/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSKmu1aB.woff2'); 
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Open Sans', sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(135deg, #ff9aee 0%, #fad0c4 100%);
+}
+
+body::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url('https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTA5L2NvbG9yLXBpbmstamotMDExLWIuanBn.jpg') no-repeat center;
+  background-size: cover;
+  z-index: -1;
+}
+
+.wrapper {
+  width: 400px;
+  border-radius: 15px;
+  padding: 40px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+  transition: all 0.3s ease;
+}
+
+.wrapper:hover {
+  box-shadow: 0 12px 48px rgba(168, 12, 12, 0.5);
+}
+
+#title {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.input-field {
+  position: relative;
+  margin: 20px 0;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.input-field label {
+  position: absolute;
+  top: 50%;
+  left: 5px;
+  transform: translateY(-160%);
+  color: #fff;
+  font-size: 16px;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+.input-field input {
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 16px;
+}
+
+.input-field input:focus ~ label,
+.input-field input:valid ~ label {
+  top: 10px;
+  font-size: 12px;
+  color: #ffdd4a;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 20px;
+  border: none;
+  outline: none;
+  background-color: #1719d2;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.register-link {
+  margin-top: 30px;
+  color: #fff;
+}
+
+.register-link a {
+  color: #fff;
+  text-decoration: underline;
+}

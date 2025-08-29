@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TNSTC Women - Bus Booking</title>
+  <link rel="stylesheet" href="../static/css/search.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-brand" id="brand">TNSTC Women</div>
+    <ul class="nav-links">
+      <li><a href="#" id="nav-home">Home</a></li>
+      <li><a href="#" id="nav-book">Book Ticket</a></li>
+      <li><a href="#" id="nav-track">Track Bus</a></li>
+      <li><a href="#" id="nav-help">Help Desk</a></li>  
+      <li><a href="#" id="nav-offers">Offers</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#">Help</a>
+      <select id="languageSelect">
+        <option value="en">English</option>
+        <option value="ta">தமிழ்</option>
+        <option value="hi">हिन्दी</option>
+        <option value="ml">മലയാളം</option>
+      </select>
+      <a href="#">Account</a>
+    </div>
+  </nav>
+
+  <main class="main-container">
+    <aside class="filters">
+      <div class="filter-scroll">
+        <h3 id="filter-title">FILTERS</h3>
+        <label><input type="checkbox" /> <span id="live">Live Tracking</span></label>
+        <label><input type="checkbox" /> <span id="price">Special Price</span></label>
+        <label><input type="checkbox" /> <span id="special">Special Bus</span></label>
+     
+        <h4 id="dep-title">Departure Time</h4>
+        <label><input type="checkbox" /> <span id="dep1">Before 6 am</span></label>
+        <label><input type="checkbox" /> <span id="dep2">6 am - 12 pm</span></label>
+        <label><input type="checkbox" /> <span id="dep3">12 pm - 6 pm</span></label>
+        <label><input type="checkbox" /> <span id="dep4">After 6 pm</span></label>
+
+        <h4 id="bus-types">Bus Types</h4>
+        <label><input type="checkbox" /> <span id="type-seater">Seater</span></label>
+        <label><input type="checkbox" /> <span id="type-sleeper">Sleeper</span></label>
+        <label><input type="checkbox" /> <span id="type-ac">AC</span></label>
+        <label><input type="checkbox" /> <span id="type-nonac">Non-AC</span></label>
+
+        <h4 id="seat-avail">Seat Availability</h4>
+        <label><input type="checkbox" /> <span id="single-seats">Single Seats</span></label>
+
+        <h4 id="arr-title">Arrival Time</h4>
+        <label><input type="checkbox" /> <span id="arr1">Before 6 am</span></label>
+        <label><input type="checkbox" /> <span id="arr2">6 am - 12 pm</span></label>
+        <label><input type="checkbox" /> <span id="arr3">12 pm - 6 pm</span></label>
+        <label><input type="checkbox" /> <span id="arr4">After 6 pm</span></label>
+
+        <h4 id="boarding-title">Boarding Points</h4>
+        <label><input type="checkbox" /> Koyambedu</label>
+        <label><input type="checkbox" /> Kilambakkam</label>
+        <label><input type="checkbox" /> Guindy</label>
+        <label><input type="checkbox" /> Chrompet</label>
+        <label><input type="checkbox" /> Chengalpattu</label>
+
+        <h4 id="drop-title">Dropping Points</h4>
+        <label><input type="checkbox" /> Gandhipuram</label>
+        <label><input type="checkbox" /> Saravanampatti</label>
+        <label><input type="checkbox" /> Kovaipudur</label>
+        <label><input type="checkbox" /> Ukkadam</label>
+        <label><input type="checkbox" /> Singanallur</label>
+      </div>
+    </aside>
+
+    <section class="results">
+      <div class="sorting-bar">
+        <span id="results-found">162 Buses found</span>
+        <span>
+          <span id="sort-by">SORT BY:</span>
+          <select>
+            <option>Departure</option>
+            <option>Duration</option>
+            <option>Arrival</option>
+            <option>Ratings</option>
+            <option>Fare</option>
+          </select>
+        </span>
+      </div>
+
+      <div class="bus-card">
+        <h3>SETC</h3>
+        <p id="type1">NON-AC SLEEPER/SEATER BUS</p>
+        <div class="info">
+          <div><strong>20:30</strong><br />Kilambakkam</div>
+          <div><strong>08h 00m</strong></div>
+          <div><strong>05:30</strong><br />Coimbatore</div>
+          <div>⭐ 4.5<br />5 ratings</div>
+          <div><strong>Rs 487/799</strong></div>
+          <div>19 Seats<br />6 Window</div>
+          <button id="view1">VIEW SEATS</button>
+        </div>
+      </div>
+
+      <div class="bus-card">
+        <h3>SETC</h3>
+        <p id="type2">AC SLEEPER/SEATER BUS</p>
+        <div class="info">
+          <div><strong>21:30</strong><br />Kilambakkam</div>
+          <div><strong>08h 00m</strong></div>
+          <div><strong>05:30</strong><br />Coimbatore</div>
+          <div>⭐ 4.5<br />5 ratings</div>
+          <div><strong>Rs 660/999</strong></div>
+          <div>25 Seats<br />10 Window</div>
+          <button id="view2">VIEW SEATS</button>
+        </div>
+      </div>
+
+      <div class="bus-card">
+        <h3>SETC</h3>
+        <p id="type3">ULTRA DELUXE</p>
+        <div class="info">
+          <div><strong>22:30</strong><br />Kilambakkam</div>
+          <div><strong>10h 30m</strong></div>
+          <div><strong>09:00</strong><br />Coimbatore</div>
+          <div>⭐ 4.0<br />5 ratings</div>
+          <div><strong>Rs 400</strong></div>
+          <div>30 Seats<br />15 Window</div>
+          <button id="view3">VIEW SEATS</button>
+        </div>
+      </div>
+
+      <div class="bus-card">
+        <h3>SETC</h3>
+        <p id="type4">AIR CONDITIONED</p>
+        <div class="info">
+          <div><strong>22:40</strong><br />Kilambakkam</div>
+          <div><strong>09h 00m</strong></div>
+          <div><strong>07:40</strong><br />Coimbatore</div>
+          <div>⭐ 4.7<br />5 ratings</div>
+          <div><strong>Rs 660</strong></div>
+          <div>29 Seats<br />10 Window</div>
+          <button id="view4">VIEW SEATS</button>
+        </div>
+      </div>
+
+      <div class="bus-card">
+        <h3>SETC-CHERAN EXPRESS</h3>
+        <p id="type5">NON-AC SLEEPER/SEATER BUS</p>
+        <div class="info">
+          <div><strong>23:30</strong><br />Kilambakkam</div>
+          <div><strong>07h 00m</strong></div>
+          <div><strong>06:30</strong><br />Coimbatore</div>
+          <div>⭐ 4.9<br />5 ratings</div>
+          <div><strong>Rs 499/799</strong></div>
+          <div>10 Seats<br />2 Window</div>
+          <button id="view5">VIEW SEATS</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const translations = {
+      en: {
+        brand: "TNSTC Women",
+        "nav-home": "Home",
+        "nav-book": "Book Ticket",
+        "nav-track": "Track Bus",
+        "nav-help": "Help Desk",
+        "nav-offers": "Offers",
+        "filter-title": "FILTERS",
+        live: "Live Tracking",
+        price: "Special Price",
+        special: "Special Bus",
+        "dep-title": "Departure Time", dep1: "Before 6 am", dep2: "6 am - 12 pm", dep3: "12 pm - 6 pm", dep4: "After 6 pm",
+        "bus-types": "Bus Types", "type-seater": "Seater", "type-sleeper": "Sleeper", "type-ac": "AC", "type-nonac": "Non-AC",
+        "seat-avail": "Seat Availability", "single-seats": "Single Seats",
+        "arr-title": "Arrival Time", arr1: "Before 6 am", arr2: "6 am - 12 pm", arr3: "12 pm - 6 pm", arr4: "After 6 pm",
+        "boarding-title": "Boarding Points", "drop-title": "Dropping Points",
+        "results-found": "162 Buses found",
+        "sort-by": "SORT BY:",
+        type1: "NON-AC SLEEPER/SEATER BUS",
+        type2: "AC SLEEPER/SEATER BUS",
+        type3: "ULTRA DELUXE",
+        type4: "AIR CONDITIONED",
+        type5: "NON-AC SLEEPER/SEATER BUS",
+        view1: "VIEW SEATS",
+        view2: "VIEW SEATS",
+        view3: "VIEW SEATS",
+        view4: "VIEW SEATS",
+        view5: "VIEW SEATS"
+      },
+      ta: {
+        brand: "டி.என்.எஸ்.டி.சி பெண்கள்",
+        "nav-home": "முகப்பு",
+        "nav-book": "டிக்கெட் பதிவு",
+        "nav-track": "பஸ் கண்காணிப்பு",
+        "nav-help": "உதவிக் கேடயம்",
+        "nav-offers": "சலுகைகள்",
+        "filter-title": "வடிகட்டிகள்",
+        live: "நேரடி கண்காணிப்பு",
+        price: "சிறப்பு விலை",
+        special: "சிறப்பு பஸ்",
+        "dep-title": "புறப்படும் நேரம்", dep1: "காலை 6 மணி முன்", dep2: "காலை 6 - மதியம் 12", dep3: "மதியம் 12 - மாலை 6", dep4: "மாலை 6க்கு பின்",
+        "bus-types": "பஸ் வகைகள்", "type-seater": "அமரும்", "type-sleeper": "தூங்கும்", "type-ac": "ஏசி", "type-nonac": "ஏசி அல்லாதது",
+        "seat-avail": "இருப்பிடங்கள்", "single-seats": "ஒற்றை இருக்கைகள்",
+        "arr-title": "வந்தடைவு நேரம்", arr1: "காலை 6 மணி முன்", arr2: "காலை 6 - மதியம் 12", arr3: "மதியம் 12 - மாலை 6", arr4: "மாலை 6க்கு பின்",
+        "boarding-title": "பயண தொடக்கப் புள்ளிகள்", "drop-title": "இறங்கும் புள்ளிகள்",
+        "results-found": "162 பஸ்கள் கிடைத்தன",
+        "sort-by": "தரவரிசை:",
+        type1: "கூலிங் இல்லா தூங்கும் / அமரும் பஸ்",
+        type2: "ஏசி தூங்கும் / அமரும் பஸ்",
+        type3: "அல்ட்ரா டிலக்ஸ்", 
+        type4: "குளிர்சாதன வசதி",
+        type5: "கூலிங் இல்லா தூங்கும்/ அமரும் பஸ்",
+        view1: "இருக்கைகள் பார்க்க",
+        view2: "இருக்கைகள் பார்க்க",
+        view3: "இருக்கைகள் பார்க்க",
+        view4: "இருக்கைகள் பார்க்க",
+        view5: "இருக்கைகள் பார்க்க"
+      },
+      hi: {
+        brand: "टीएनएसटीसी महिला",
+        "nav-home": "होम",
+        "nav-book": "टिकट बुक करें",
+        "nav-track": "बस ट्रैक करें",
+        "nav-help": "हेल्प डेस्क",
+        "nav-offers": "ऑफर्स",
+        "filter-title": "फिल्टर",
+        live: "लाइव ट्रैकिंग",
+        price: "स्पेशल प्राइस",
+        special: "विशेष बस",
+        "dep-title": "प्रस्थान समय", dep1: "सुबह 6 बजे से पहले", dep2: "सुबह 6 - दोपहर 12", dep3: "दोपहर 12 - शाम 6", dep4: "शाम 6 बजे के बाद",
+        "bus-types": "बस प्रकार", "type-seater": "सीटर", "type-sleeper": "स्लीपर", "type-ac": "एसी", "type-nonac": "नॉन-एसी",
+        "seat-avail": "सीट उपलब्धता", "single-seats": "एकल सीटें",
+        "arr-title": "आगमन समय", arr1: "सुबह 6 बजे से पहले", arr2: "सुबह 6 - दोपहर 12", arr3: "दोपहर 12 - शाम 6", arr4: "शाम 6 बजे के बाद",
+        "boarding-title": "बोर्डिंग प्वाइंट्स", "drop-title": "ड्रॉपिंग प्वाइंट्स",
+        "results-found": "162 बसें मिलीं",
+        "sort-by": "क्रमबद्ध करें:",
+        type1: "नॉन-एसी स्लीपर/सीटर बस",
+        type2: "एसी स्लीपर/सीटर बस",
+        type3: "अल्ट्रा डीलक्स",
+        type4: "वातानुकूलित बस",
+        type5: "नॉन-एसी स्लीपर/सीटर बस",
+        view1: "सीट देखें",
+        view2: "सीट देखें",
+        view3: "सीट देखें",
+        view4: "सीट देखें",
+        view5: "सीट देखें"
+      },
+      ml: {
+        brand: "ടിഎൻഎസ്ടിസി സ്ത്രീകൾ",
+        "nav-home": "ഹോം",
+        "nav-book": "ടിക്കറ്റ് ബുക്ക് ചെയ്യുക",
+        "nav-track": "ബസ് ട്രാക്കുചെയ്യുക",
+        "nav-help": "ഹെൽപ് ഡെസ്ക്",
+        "nav-offers": "ഓഫറുകൾ",
+        "filter-title": "ഫിൽട്ടറുകൾ",
+        live: "ലൈവ് ട്രാക്കിംഗ്",
+        price: "സ്പെഷ്യൽ വില",
+        special: "സ്പെഷ്യൽ ബസ്",
+        "dep-title": "പുറപ്പെടുന്ന സമയം", dep1: "6am മുൻപ്", dep2: "6am - 12pm", dep3: "12pm - 6pm", dep4: "6pm കഴിഞ്ഞ്",
+        "bus-types": "ബസ് തരം", "type-seater": "സീറ്റർ", "type-sleeper": "സ്ലീപ്പർ", "type-ac": "എസി", "type-nonac": "നോൺ-എസി",
+        "seat-avail": "സീറ്റുകൾ ലഭ്യത", "single-seats": "ഒറ്റ സീറ്റുകൾ",
+        "arr-title": "വരവ് സമയം", arr1: "6am മുൻപ്", arr2: "6am - 12pm", arr3: "12pm - 6pm", arr4: "6pm കഴിഞ്ഞ്",
+        "boarding-title": "ബോർഡിംഗ് പോയിന്റുകൾ", "drop-title": "ഡ്രോപ്പിംഗ് പോയിന്റുകൾ",
+        "results-found": "162 ബസുകൾ ലഭിച്ചു",
+        "sort-by": "തരം തിരിക്കുക:",
+        type1: "എസി അല്ലാത്ത സ്ലീപർ/സീറ്റർ ബസ്",
+        type2: "എസി സ്ലീപർ/സീറ്റർ ബസ്",
+        type3: "അൾട്രാ ഡീലക്സ്",
+        type4: "എയർ കണ്ടീഷൻഡ്",
+        type5: "എസി അല്ലാത്ത സ്ലീപർ/സീറ്റർ ബസ്",
+        view1: "സീറ്റുകൾ കാണുക",
+        view2: "സീറ്റുകൾ കാണുക",
+        view3: "സീറ്റുകൾ കാണുക",
+        view4: "സീറ്റുകൾ കാണുക",
+        view5: "സീറ്റുകൾ കാണുക"
+      }
+    };
+
+    const languageSelect = document.getElementById("languageSelect");
+    languageSelect.addEventListener("change", function () {
+      const lang = this.value;
+      const content = translations[lang];
+      for (const id in content) {
+        const el = document.getElementById(id);
+        if (el) el.textContent = content[id];
+      }
+    });
+  </script>
+</body>
+</html>
